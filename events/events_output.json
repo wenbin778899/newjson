@@ -1,0 +1,1915 @@
+{
+    "qiangji": {
+        "2103": [
+            {
+                "time": "2025-04-01",
+                "time_end": "2025-05-10",
+                "description": "考生登录上海交通大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-07",
+                "time_end": "2025-05-07",
+                "description": "第二类考生完成报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-08",
+                "time_end": "2025-05-08",
+                "description": "公布第二类考生审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-XX-XX",
+                "time_end": "2025-XX-XX",
+                "description": "所有考生参加我校组织的笔试（高考后一周内）",
+                "approximate": true
+            },
+            {
+                "time": "2025-XX-XX",
+                "time_end": "2025-XX-XX",
+                "description": "对笔试通过且完成强基计划志愿确认的考生进行综合面试和体育测试",
+                "approximate": true
+            }
+        ],
+        "4101": [
+            {
+                "time": "2025-04-17",
+                "time_end": "2025-05-10",
+                "description": "考生登录东北大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "考生登录东北大学强基计划报名平台确认是否参加东北大学强基计划考核测试并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-04",
+                "time_end": "2025-07-04",
+                "description": "东北大学考核测试完成",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "拟录取名单经学校招生工作领导小组审定批准后报各省级招办审核，并办理录取手续",
+                "approximate": false
+            }
+        ],
+        "1102": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生登录东南大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-01",
+                "time_end": "2025-06-05T12:00:00",
+                "description": "审核通过的第一类考生登录报名平台确认是否参加初试并交费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "组织初试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-20",
+                "description": "组织复试，包括体育测试和综合面试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "5302": [
+            {
+                "time": "2025-04-19",
+                "time_end": "2025-05-10",
+                "description": "考生登录中南大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "考生登录报名平台确认是否参加考核并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "description": "依据高考成绩确定入围考核考生名单和入围专业并公示入围标准",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-01",
+                "description": "学校进行考核（含面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单",
+                "approximate": false
+            }
+        ],
+        "3102": [
+            {
+                "time": "2025-05-10",
+                "description": "考生完成网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-08",
+                "time_end": "2025-05-08",
+                "description": "第二类考生上传竞赛成绩证明截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-09",
+                "description": "公布第二类考生学科特长审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-13",
+                "description": "组织初试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-21",
+                "description": "组织复试，含专业面试和体育测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "公示录取标准",
+                "approximate": false
+            }
+        ],
+        "3110": [
+            {
+                "time": "2025-04-20",
+                "time_end": "2025-05-10",
+                "description": "考生登录中国农业大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "报名考生登录中国农业大学强基计划报名平台确认是否参加校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "description": "公布入围校考名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-01",
+                "time_end": "2025-07-02",
+                "description": "进行校考（含笔试、面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "2621": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生登录中国海洋大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生在报名系统内对参加强基计划招生考试的意愿进行确认并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06月下旬",
+                "description": "确定入围校考名单",
+                "approximate": true
+            },
+            {
+                "time": "2025-07-04",
+                "description": "学校拟举行考核，包括面试和体育测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "2301": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "第一类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-07",
+                "description": "第二类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-08",
+                "description": "发布第二类考生审核结果",
+                "approximate": false
+            },
+            {
+                "time": "高考后",
+                "time_end": "高考出分前",
+                "description": "第一类考生笔试",
+                "approximate": true
+            },
+            {
+                "time": "高考后",
+                "time_end": "高考出分前",
+                "description": "第一类考生综合面试",
+                "approximate": true
+            },
+            {
+                "time": "高考后",
+                "time_end": "高考出分前",
+                "description": "第二类考生单独考核",
+                "approximate": true
+            },
+            {
+                "time": "高考后",
+                "time_end": "高考出分前",
+                "description": "第一类和第二类考生体育测试",
+                "approximate": true
+            }
+        ],
+        "3129": [
+            {
+                "time": "2025-04-22",
+                "time_end": "2025-05-08",
+                "description": "考生登录中央民族大学强基计划报名系统完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生在报名系统内确认是否参加中央民族大学强基计划校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "time_end": "2025-06-27",
+                "description": "中央民族大学确定并公示入围学校考核考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-03",
+                "time_end": "2025-07-03",
+                "description": "中央民族大学对入围考生进行学校考核（含笔试、面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "中央民族大学召开学校招生委员会会议，审定强基计划预录取名单",
+                "approximate": false
+            }
+        ],
+        "5401": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生登录中山大学强基计划报名平台完成网上预报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生登录报名平台进行报考确认并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "确定各省入围考核考生名单并公示入围标准",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-03",
+                "description": "学校考核（面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "7201": [
+            {
+                "time": "2025-04-18",
+                "time_end": "2025-05-10",
+                "description": "兰州大学强基计划报名系统开放，考生完成信息填报",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-10",
+                "description": "考生登录兰州大学强基计划报名系统进行校考初试确认并缴费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-16",
+                "time_end": "2025-06-16",
+                "description": "兰州大学强基计划初试（高考后、出分前）",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-22",
+                "time_end": "2025-06-22",
+                "description": "兰州大学强基计划复试（包括面试和体育测试）",
+                "approximate": false
+            }
+        ],
+        "3101": [
+            {
+                "time": "2025-04-23",
+                "time_end": "2025-05-10",
+                "description": "强基计划网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-23",
+                "time_end": "2025-05-06",
+                "description": "强基计划考生破格资格申请",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-07",
+                "description": "公布考生破格资格审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "公布入围结果及入围标准",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-27",
+                "description": "开放准考证打印",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-28",
+                "time_end": "2025-07-04",
+                "description": "考核测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取结果及录取标准",
+                "approximate": true
+            }
+        ],
+        "3104": [
+            {
+                "time": "2025-04-18",
+                "time_end": "2025-04-30",
+                "description": "考生登录强基计划报名系统完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生登录强基计划报名系统进行确认",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "description": "学校确定并公布入围校考名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-01",
+                "time_end": "2025-07-03",
+                "description": "举行学校考核（含笔试、面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "3106": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-09",
+                "description": "考生登录强基计划报名系统完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "description": "考生参加学校初试（笔试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-20",
+                "description": "考生参加学校复试（面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "学校公布录取结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-16",
+                "time_end": "2025-05-09",
+                "description": "集中咨询时间，工作日9:00—11:30、14:30—17:00",
+                "approximate": false
+            }
+        ],
+        "2106": [
+            {
+                "time": "2025-04-18",
+                "time_end": "2025-05-07",
+                "description": "考生登录强基计划报名系统完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生进入报名系统确认参加学校校测",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "确定各省入围我校校测考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-02",
+                "time_end": "2025-07-03",
+                "description": "举行学校校测",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取结果",
+                "approximate": false
+            }
+        ],
+        "5202": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "报名时间：2025年4月21日上午9:00-5月10日中午12:00",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "校考确认时间：6月12日中午12:00-20日中午12:00",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "time_end": "2025-06-26",
+                "description": "6月26日前，确定入围高校考核考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-04",
+                "time_end": "2025-07-04",
+                "description": "学校将于7月4日前举行高校考核（含分专业测试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "我校于7月5日前公示录取标准",
+                "approximate": false
+            }
+        ],
+        "5402": [
+            {
+                "time": "2025-04-19",
+                "time_end": "2025-05-10",
+                "description": "考生登录华南理工大学强基计划报名平台完成网上预报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "考生登录报名平台进行报考确认并签订上传诚信考试承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06月下旬",
+                "description": "入围资格认定",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-29",
+                "time_end": "2025-07-04",
+                "description": "举行学校考核（含面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07月初",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": true
+            }
+        ],
+        "1101": [
+            {
+                "time": "2025-04-23",
+                "time_end": "2025-05-10",
+                "description": "第一类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-23",
+                "time_end": "2025-05-07",
+                "description": "第二类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-08",
+                "description": "公布第二类考生学科特长审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-10",
+                "description": "第一类考生确认是否参加初试并交费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-10",
+                "description": "第二类考生确认是否参加复试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "组织初试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-17",
+                "description": "组织复试",
+                "approximate": false
+            },
+            {
+                "time": "高考后",
+                "description": "完成录取",
+                "approximate": true
+            }
+        ],
+        "3201": [
+            {
+                "time": "2025-04-20T10:00",
+                "time_end": "2025-05-10T18:00",
+                "description": "第一类考生网上报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-20T10:00",
+                "time_end": "2025-05-09T18:00",
+                "description": "第二类考生网上报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-10T10:00",
+                "description": "第二类考生审核结果预计公布时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-11T09:00",
+                "time_end": "2025-06-19T17:00",
+                "description": "考生确认是否参加南开大学强基计划考核并签订承诺书，打印准考证时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-07",
+                "description": "预计举行学校考核时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-07-05T00:00",
+                "description": "公布录取名单并公示录取标准时间",
+                "approximate": false
+            }
+        ],
+        "2411": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生登录教育部强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-08",
+                "description": "第二类考生登录教育部强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-09",
+                "description": "通过报名平台公布第二类考生竞赛成绩审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-12",
+                "time_end": "2025-05-16",
+                "description": "考生登录厦门大学招生网缴交报考费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "初试安排在高考后一周内，考生下载打印准考证",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-22",
+                "description": "复试将于6月22日前进行",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "4201": [
+            {
+                "time": "2025-04-24",
+                "time_end": "2025-05-10",
+                "description": "考生登录吉林大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "考生登录报名平台确认参加校考并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "time_end": "2025-06-27",
+                "description": "考生登录报名平台查询入围情况",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-28",
+                "time_end": "2025-06-28",
+                "description": "考生登录报名平台打印准考证",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-30",
+                "time_end": "2025-06-30",
+                "description": "吉林大学强基计划考核开始",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "2102": [
+            {
+                "time": "2025-04-22",
+                "time_end": "2025-05-10",
+                "description": "第一类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-22",
+                "time_end": "2025-05-08",
+                "description": "第二类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-09",
+                "description": "发布破格资格审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-10",
+                "description": "审核不通过者重新以第一类考生报名或取消报名的截止日期",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-13",
+                "description": "所有考生参加初试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-21",
+                "description": "完成确认复试的考生参加复试（含面试和体育测试）",
+                "approximate": false
+            }
+        ],
+        "4301": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "第一类考生强基计划报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-04-30",
+                "description": "第二类考生强基计划报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-02",
+                "description": "第二类考生材料审核结果公布",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-11",
+                "time_end": "2025-06-18",
+                "description": "考生确认是否参加强基计划校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "完成强基计划入围工作并公示入围标准",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-30",
+                "time_end": "2025-07-03",
+                "description": "强基计划考核（包括综合面试、体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "6101": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-08",
+                "description": "考生登录四川大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生确认是否参加四川大学强基计划校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-02",
+                "description": "四川大学组织校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "学校招生委员会审定强基计划预录取名单并报各省级招生考试机构审核",
+                "approximate": false
+            }
+        ],
+        "102": [
+            {
+                "time": "2025-04-19",
+                "time_end": "2025-05-09",
+                "description": "考生登录国防科技大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生在报名平台进行确认并签订诚信承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-06",
+                "description": "确定入围学校考核考生名单并公示入围标准",
+                "approximate": true
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-07",
+                "description": "举行学校考核（含笔试、面试和体育测试）",
+                "approximate": true
+            },
+            {
+                "time": "2025-07",
+                "description": "开放录取结果查询并公示录取标准",
+                "approximate": true
+            }
+        ],
+        "2101": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "A类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-06",
+                "description": "B类考生网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-08",
+                "description": "发布破格资格审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "举行初试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-22",
+                "description": "举行复试",
+                "approximate": false
+            }
+        ],
+        "4131": [
+            {
+                "time": "2025-04-19",
+                "time_end": "2025-05-10",
+                "description": "考生可登录大连理工大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "考生登录强基计划报名平台确认报考志愿并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "考生可通过强基计划报名平台查询本人校考入围结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-28",
+                "time_end": "2025-06-28",
+                "description": "考生可登录报名系统在线打印准考证",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-01",
+                "description": "入围考生参加大连理工大学组织的考核（含面试和体育测试)",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取标准，考生可在报名平台查询本人预录取情况",
+                "approximate": false
+            }
+        ],
+        "3202": [
+            {
+                "time": "2025-04-19",
+                "time_end": "2025-05-10",
+                "description": "报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "确认考试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "time_end": "2025-06-26",
+                "description": "确定入围校考考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-04",
+                "time_end": "2025-07-04",
+                "description": "校考时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "录取时间",
+                "approximate": false
+            }
+        ],
+        "2601": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生登录山东大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "已报名考生通过强基计划报名平台确认是否参加学校考核并签订考生承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-03",
+                "description": "组织校考，包括笔试、面试和体育测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "5201": [
+            {
+                "time": "2025-04-18",
+                "time_end": "2025-05-07",
+                "description": "考生登录武汉大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-02",
+                "description": "武汉大学考核测试原则上完成",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "拟录取名单经学校审定批准后报各省级招办审核，并办理录取手续",
+                "approximate": false
+            }
+        ],
+        "2201": [
+            {
+                "time": "2025-04-22",
+                "time_end": "2025-05-10",
+                "description": "考生登录浙江大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-22",
+                "time_end": "2025-05-07",
+                "description": "第二类考生登录浙江大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-08",
+                "description": "预计向第二类考生发布审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-10",
+                "time_end": "2025-05-10",
+                "description": "审核不通过者可于5月10日24:00前重新报名或取消报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-06-12",
+                "description": "初审通过考生进行考试确认并上传《诚信考试承诺书》",
+                "approximate": false
+            }
+        ],
+        "3103": [
+            {
+                "time": "2025-04-23",
+                "time_end": "2025-05-10",
+                "description": "强基计划招生报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-04-23",
+                "time_end": "2025-05-06",
+                "description": "强基计划考生破格资格申请及审核",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-07",
+                "description": "公布考生破格资格审核结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "description": "公布入围结果",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-27",
+                "description": "开放准考证打印",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-28",
+                "time_end": "2025-07-03",
+                "description": "考核测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布综合成绩与录取结果，并按规定公示相应录取标准",
+                "approximate": false
+            }
+        ],
+        "5301": [
+            {
+                "time": "2025-05-10",
+                "description": "考生须于5月10日前登录“强基计划报名平台”按要求填写报名信息",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-18",
+                "description": "考生登录“强基计划报名平台”进行学校考核确认，并上传考试诚信承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "对于符合报名条件且高考成绩达到所在省（区、市）特殊类型招生录取控制参考分数线的考生，我校将依据考生高考成绩和化学科目高考成绩加权计算得到的入围成绩，按照强基计划分省分专业招生计划数4倍确定入围考核名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "学校公示最低录取标准",
+                "approximate": false
+            }
+        ],
+        "6104": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生可访问电子科技大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-20",
+                "description": "考生完成确认环节并签订承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "公布考生入围考核结果和入围标准",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-01",
+                "description": "入围考核的考生打印准考证",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-01",
+                "description": "体育测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-02",
+                "description": "能力考核",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "7141": [
+            {
+                "time": "2025-04-20",
+                "time_end": "2025-05-10",
+                "description": "考生登录西北农林科技大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "报名考生登录强基计划报名平台确认是否参加校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "time_end": "2025-06-26",
+                "description": "公布入围参加校考考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-03",
+                "time_end": "2025-07-03",
+                "description": "举行校考",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "公布录取名单并公示录取标准",
+                "approximate": false
+            }
+        ],
+        "7102": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "考生登录西北工业大学强基计划报名平台完成网上报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-18",
+                "description": "考生在报名平台确认是否参加西北工业大学考核，并签署诚信承诺书",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "time_end": "2025-06-26",
+                "description": "学校公布入围校考名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-02",
+                "time_end": "2025-07-02",
+                "description": "西北工业大学举行考核（含面试和体育测试)",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "time_end": "2025-07-05",
+                "description": "录取标准在西北工业大学本科招生信息网公示",
+                "approximate": false
+            }
+        ],
+        "7104": [
+            {
+                "time": "2025-04-21",
+                "time_end": "2025-05-10",
+                "description": "网上报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-15",
+                "time_end": "2025-05-20",
+                "description": "初试考点选择及缴费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "description": "初试时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-13",
+                "description": "复试名单公布时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-14",
+                "description": "复试确认时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-18",
+                "description": "复试时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-27",
+                "description": "拟录取结果公布时间",
+                "approximate": true
+            }
+        ],
+        "6201": [
+            {
+                "time": "2025-05-11",
+                "description": "考生报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "time_end": "2025-06-20",
+                "description": "考生确认是否参加学校考核",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26",
+                "description": "确定入围考核名单并公示入围标准",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-28",
+                "description": "打印准考证开始",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-30",
+                "time_end": "2025-06-30",
+                "description": "学校考核（学科能力面试和体育测试）",
+                "approximate": false
+            },
+            {
+                "time": "2025-07-05",
+                "description": "确定拟录名单并公示录取标准",
+                "approximate": false
+            },
+            {
+                "time": "2025-07",
+                "description": "录取通知书寄出",
+                "approximate": true
+            }
+        ]
+    },
+    "cqaa": {
+        "2129": [
+            {
+                "time": "2026-05-06",
+                "description": "“校园开放日”活动网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2026-05-31",
+                "description": "参加“校园开放日”活动的考生名单提供查询",
+                "approximate": false
+            },
+            {
+                "time": "2026-06-10",
+                "time_end": "2026-06-20",
+                "description": "举办“校园开放日”活动",
+                "approximate": false
+            }
+        ],
+        "2168": [
+            {
+                "time": "2026-02-01",
+                "description": "完成网申系统填写并在线提交",
+                "approximate": false
+            },
+            {
+                "time": "2026-02-01",
+                "description": "寄送纸质申请材料至上海纽约大学本科招生办公室",
+                "approximate": false
+            },
+            {
+                "time": "2026-02-01",
+                "description": "提交英语语言测试成绩",
+                "approximate": false
+            },
+            {
+                "time": "2026-03",
+                "description": "通知学生初审结果",
+                "approximate": false
+            }
+        ],
+        "1102": [
+            {
+                "time": "2025-04-30",
+                "time_end": "2025-05-12",
+                "description": "综合评价报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-12",
+                "time_end": "2025-05-12",
+                "description": "网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "time_end": "2025-05-25",
+                "description": "公布初审结果并公示，考生可在报名系统内查询",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-05-31",
+                "description": "考生确认报考高校志愿及顺序",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-06-05",
+                "description": "交费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-12",
+                "description": "报名系统内打印校测准考证",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "time_end": "2025-06-15",
+                "description": "学校测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-22",
+                "time_end": "2025-06-22",
+                "description": "公布入围名单并公示",
+                "approximate": false
+            }
+        ],
+        "3156": [
+            {
+                "time": "2025-04-30",
+                "time_end": "2025-05-15",
+                "description": "网上报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-15",
+                "description": "综合评价测试报名志愿确认截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "description": "江苏省、浙江省测试入围网上公布时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-10",
+                "description": "其余省份测试入围公布时间",
+                "approximate": false
+            }
+        ],
+        "3116": [
+            {
+                "time": "2025-03-15",
+                "time_end": "2025-04-15",
+                "description": "考生登录我校本科招生网网上报名系统进行报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05",
+                "description": "初审结果公布",
+                "approximate": true
+            },
+            {
+                "time": "2025-06",
+                "description": "初审结果为“通过”的考生参加我校统一组织的能力测试",
+                "approximate": true
+            }
+        ],
+        "5402": [
+            {
+                "time": "2025-05-10",
+                "time_end": "2025-05-10",
+                "description": "考生完成网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "time_end": "2025-05-25",
+                "description": "公布初审通过考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-05-31",
+                "description": "初审通过考生确认报考高校志愿及顺序截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-06",
+                "description": "组织学校考核（含机试、面试）",
+                "approximate": true
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-06",
+                "description": "公布学校考核成绩",
+                "approximate": true
+            }
+        ],
+        "1101": [
+            {
+                "time": "2025-04-30",
+                "description": "简章发布时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-05-15",
+                "description": "报名截止时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-05-25",
+                "description": "初审结果时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-05-31",
+                "description": "确认志愿时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-10",
+                "description": "校测时间（学科特长类）",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-26T12:00:00",
+                "description": "确认考试时间（学科兴趣类）",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-28",
+                "description": "校测时间（学科兴趣类）",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "description": "入选名单时间",
+                "approximate": true
+            },
+            {
+                "time": "2025-07",
+                "description": "录取公示时间",
+                "approximate": true
+            }
+        ],
+        "5455": [
+            {
+                "time": "2025-04-30",
+                "description": "注册报名截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-07",
+                "description": "资料提交截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05",
+                "time_end": "2025-05",
+                "description": "材料初审完成并公示通过初审的考生名单",
+                "approximate": true
+            },
+            {
+                "time": "2025-06-12",
+                "description": "全国统一机试举行",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-06",
+                "description": "举行面试",
+                "approximate": true
+            }
+        ],
+        "1922": [
+            {
+                "time": "2026-01-03",
+                "time_end": "2026-01-03",
+                "description": "第一轮申请截止日期",
+                "approximate": false
+            },
+            {
+                "time": "2026-01-09",
+                "time_end": "2026-01-19",
+                "description": "第一轮人工智能面试时间",
+                "approximate": false
+            },
+            {
+                "time": "2026-02-05",
+                "time_end": "2026-02-05",
+                "description": "第二轮申请截止日期",
+                "approximate": false
+            },
+            {
+                "time": "2026-02-27",
+                "time_end": "2026-03-09",
+                "description": "第二轮人工智能面试时间",
+                "approximate": false
+            },
+            {
+                "time": "2026-03-14",
+                "time_end": "2026-03-29",
+                "description": "校园日活动场次时间",
+                "approximate": false
+            },
+            {
+                "time": "2026-04-20",
+                "time_end": "2026-04-20",
+                "description": "入围名单发布日期",
+                "approximate": false
+            },
+            {
+                "time": "2026-05-01",
+                "time_end": "2026-05-31",
+                "description": "江苏入围考生确认综合评价A类院校志愿及顺序的时间",
+                "approximate": false
+            },
+            {
+                "time": "2026-07-01",
+                "time_end": "2026-07-10",
+                "description": "江苏省教育考试院在本科提前批次之前进行投档操作",
+                "approximate": false
+            }
+        ],
+        "5480": [
+            {
+                "time": "2025-04-21",
+                "description": "开始公布通过初审获得学校测试资格的考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-20",
+                "time_end": "2025-05-20",
+                "description": "网上报名截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "description": "学校测试时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "description": "发布考生学校测试成绩和成绩合格入围考生名单",
+                "approximate": true
+            }
+        ],
+        "8055": [
+            {
+                "time": "2025-05-20",
+                "description": "网络报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-28",
+                "description": "初审结果公布",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "description": "江苏省教育考试院网上确认截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-03",
+                "description": "准考证打印开始",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-13",
+                "time_end": "2025-06-15",
+                "description": "学校综合测试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06",
+                "description": "综合测试结果查询",
+                "approximate": true
+            }
+        ],
+        "5456": [
+            {
+                "time": "2025-05-08",
+                "time_end": "2025-05-08T17:00:00",
+                "description": "报名截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05",
+                "time_end": "2025-05",
+                "description": "初审结果公布",
+                "approximate": true
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-06",
+                "description": "考试确认及缴费",
+                "approximate": true
+            },
+            {
+                "time": "2025-06",
+                "time_end": "2025-06",
+                "description": "入学测试时间",
+                "approximate": true
+            }
+        ]
+    },
+    "cqab": {
+        "1113": [
+            {
+                "time": "2025-04-28",
+                "description": "考生登录报名系统完成报名",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-10",
+                "description": "考生报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-20",
+                "description": "公布初审通过的考生名单",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-01",
+                "description": "考生确认考试并交费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-11",
+                "description": "考生打印准考证",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-18",
+                "description": "综合评价招生面试",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-23",
+                "description": "公布面试成绩",
+                "approximate": false
+            }
+        ],
+        "1106": [
+            {
+                "time": "2025-05-10",
+                "time_end": "2025-05-10",
+                "description": "网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "time_end": "2025-05-25",
+                "description": "初审通过的考生名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-05-31",
+                "description": "通过初审者网上确认参加面试的截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-05-31",
+                "description": "通过资格初审的考生进行面试确认及缴费的截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-14",
+                "time_end": "2025-06-15",
+                "description": "考核时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-22",
+                "time_end": "2025-06-22",
+                "description": "入围名单公示",
+                "approximate": false
+            }
+        ],
+        "1112": [
+            {
+                "time": "2025-04-29",
+                "time_end": "2025-05-10",
+                "description": "报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "获得面试资格的申请人名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-14",
+                "time_end": "2025-06-15",
+                "description": "南京医科大学面试时间",
+                "approximate": false
+            }
+        ],
+        "1110": [
+            {
+                "time": "2025-05-10",
+                "description": "网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "初审合格名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "description": "初审合格的考生确认考试并缴费截止",
+                "approximate": false
+            }
+        ],
+        "1108": [
+            {
+                "time": "2025-04-30",
+                "time_end": "2025-05-10",
+                "description": "报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-10",
+                "time_end": "2025-05-10T17:00:00",
+                "description": "报名系统关闭",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "审核结果公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-01",
+                "time_end": "2025-06-01T17:00:00",
+                "description": "初审通过考生网上确认及缴费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "考试安排",
+                "approximate": false
+            }
+        ],
+        "1115": [
+            {
+                "time": "2025-05-09",
+                "time_end": "2025-05-09",
+                "description": "报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "time_end": "2025-05-25",
+                "description": "通过资格初审的考生名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-05-31",
+                "description": "面试确认及缴费截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "time_end": "2025-06-15",
+                "description": "考核时间",
+                "approximate": false
+            }
+        ],
+        "1111": [
+            {
+                "time": "2025-04-29",
+                "description": "招生简章发布",
+                "approximate": false
+            },
+            {
+                "time": "即日起至2025-05-10",
+                "description": "报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "初审通过的考生名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "description": "面试确认并缴费截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-14",
+                "time_end": "2025-06-15",
+                "description": "面试考核时间",
+                "approximate": false
+            }
+        ],
+        "1301": [],
+        "1381": [
+            {
+                "time": "2025-04-30",
+                "time_end": "2025-05-10",
+                "description": "报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-10",
+                "description": "获奖证书、荣誉称号证书应在2025年5月10日之前取得",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "初审通过的考生名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "time_end": "2025-05-31",
+                "description": "网上确认参加面试和缴纳报名测试费截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-02",
+                "description": "退费受理申请时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-14",
+                "time_end": "2025-06-14",
+                "description": "面试报到",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "面试时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-22",
+                "description": "面试合格考生名单报省教育考试院并公示",
+                "approximate": false
+            }
+        ],
+        "1401": [
+            {
+                "time": "2025-05-10",
+                "description": "网上报名截止",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "初审通过的考生名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "description": "初审合格的考生确认参加考试并进行缴费",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-03",
+                "time_end": "2025-06-10",
+                "description": "考生打印准考证",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "考核时间初定于6月15日",
+                "approximate": false
+            }
+        ],
+        "1222": [
+            {
+                "time": "2025-04-30",
+                "time_end": "2025-05-10",
+                "description": "报名时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-25",
+                "description": "审核通过的考生名单公示",
+                "approximate": false
+            },
+            {
+                "time": "2025-05-31",
+                "description": "审核通过的考生网上缴费及考核确认截止时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-12",
+                "time_end": "2025-06-15",
+                "description": "打印准考证时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06-15",
+                "description": "考核时间",
+                "approximate": false
+            },
+            {
+                "time": "2025-06月下旬",
+                "description": "入围名单公示",
+                "approximate": true
+            }
+        ]
+    }
+}
